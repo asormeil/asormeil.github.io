@@ -4,24 +4,24 @@ import "./ExperienceCard.scss";
 export default function ExperienceCard({cardInfo, isDark}) {
   const imgRef = createRef();
 
-  // function rgb(values) {
-  //   return typeof values === "undefined"
-  //     ? null
-  //     : "rgb(" + values.join(", ") + ")";
-  // }
+  function rgb(values) {
+    return typeof values === "undefined"
+      ? null
+      : "rgb(" + values.join(", ") + ")";
+  }
 
-  // const GetDescBullets = ({descBullets, isDark}) => {
-  //   return descBullets
-  //     ? descBullets.map((item, i) => (
-  //         <li
-  //           key={i}
-  //           className={isDark ? "subTitle dark-mode-text" : "subTitle"}
-  //         >
-  //           {item}
-  //         </li>
-  //       ))
-  //     : null;
-  // };
+  const GetDescBullets = ({descBullets, isDark}) => {
+    return descBullets
+      ? descBullets.map((item, i) => (
+          <li
+            key={i}
+            className={isDark ? "subTitle dark-mode-text" : "subTitle"}
+          >
+            {item}
+          </li>
+        ))
+      : null;
+  };
 
   return (
     <div className={isDark ? "experience-card-dark" : "experience-card"}>
@@ -67,9 +67,9 @@ export default function ExperienceCard({cardInfo, isDark}) {
         >
           {cardInfo.desc}
         </p>
-        {/* <ul>
+        <ul>
           <GetDescBullets descBullets={cardInfo.descBullets} isDark={isDark} />
-        </ul> */}
+        </ul>
       </div>
     </div>
   );

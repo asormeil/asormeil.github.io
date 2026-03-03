@@ -36,7 +36,7 @@ export default function Greeting() {
                     : "greeting-text-p subTitle"
                 }
               >
-                {greeting.subTitle0}
+                {greeting.subTitle}
               </p>
               <p
                 className={

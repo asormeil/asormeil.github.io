@@ -21,13 +21,11 @@ const illustration = {
 
 const greeting = {
   username: "Asma (Benny) Sormeily",
-  title: "Hello, I'm Asma!",
-  subTitle: emoji(
-    "As an accomplished Full-Stack Engineer with over 7 years of industry experience and a passion for lifelong learning, I bring a rich blend of academic and professional expertise. My educational background is marked by a Master's degree in Computer Science (GPA 4.0/4.0) and a Bachelor's in Software Engineering (GPA 3.52/4.0). My commitment to continuous professional development is further exemplified by a multitude of certifications in diverse technologies and methodologies. Skilled in JavaScript, Node.js, React.js, and both SQL and NoSQL databases, I combine academic rigor with extensive practical industry experience to adeptly navigate and contribute to the ever-evolving landscape of software development"
-  ),
-
-  resumeLink: "", // Set to empty to hide the button
-  displayGreeting: true // Set false to hide this section, defaults to true
+  title: "Hi, I’m Asma (Benny).",
+  subTitle:
+    "Senior Full-Stack Engineer (7+ years) building scalable backend systems and polished web/mobile features in data-heavy products. I work a lot with event-driven/serverless AWS, TypeScript/JavaScript, React/Vue/React Native, and data pipelines—always focusing on measurable impact and reliable releases.",
+  resumeLink: "", // add your PDF link if you have one
+  displayGreeting: true
 };
 
 // Social Media Links
@@ -50,30 +48,39 @@ const socialMediaLinks = {
 // Skills Section
 
 const skillsSection = {
+  // title: "Specialties & Skills",
+  // subTitle: "Blending Technical Expertise with Innovative Approaches",
+  // skills: [
+  //   emoji(
+  //     "💻 Proficient and certified in advanced frameworks like React, Node.js, Angular, and Typescript."
+  //   ),
+  //   emoji(
+  //     "🌐 Adept in crafting web services, utilizing contemporary design patterns, and optimizing data retrieval processes for enhanced performance."
+  //   ),
+  //   emoji(
+  //     "🔗 Dedicated to Agile methodologies, fostering collaborative and cross-functional team dynamics for efficient project execution."
+  //   ),
+  //   emoji(
+  //     "🔒 Extensive understanding of security best practices in API development, including OAuth, JWT, and advanced validation techniques."
+  //   ),
+  //   emoji(
+  //     "✨ Committed to adhering to Software Development Life Cycle (SDLC) principles, maintaining clean code standards, and focusing on user experience optimization."
+  //   ),
+  //   emoji(
+  //     "📊 Demonstrated expertise in data modeling using SQL/noSQL databases and proficient in data analysis using Python."
+  //   ),
+  //   emoji(
+  //     "🤖 Well-versed in Generative Pre-trained Transformers (GPT), Large Language Models (LLMs), and prompt engineering, with practical project experience."
+  //   )
+  // ],
   title: "Specialties & Skills",
-  subTitle: "Blending Technical Expertise with Innovative Approaches",
+  subTitle: "Backend scale + product features, with strong ownership",
   skills: [
-    emoji(
-      "💻 Proficient and certified in advanced frameworks like React, Node.js, Angular, and Typescript."
-    ),
-    emoji(
-      "🌐 Adept in crafting web services, utilizing contemporary design patterns, and optimizing data retrieval processes for enhanced performance."
-    ),
-    emoji(
-      "🔗 Dedicated to Agile methodologies, fostering collaborative and cross-functional team dynamics for efficient project execution."
-    ),
-    emoji(
-      "🔒 Extensive understanding of security best practices in API development, including OAuth, JWT, and advanced validation techniques."
-    ),
-    emoji(
-      "✨ Committed to adhering to Software Development Life Cycle (SDLC) principles, maintaining clean code standards, and focusing on user experience optimization."
-    ),
-    emoji(
-      "📊 Demonstrated expertise in data modeling using SQL/noSQL databases and proficient in data analysis using Python."
-    ),
-    emoji(
-      "🤖 Well-versed in Generative Pre-trained Transformers (GPT), Large Language Models (LLMs), and prompt engineering, with practical project experience."
-    )
+    emoji("⚡ Event-driven & serverless systems on AWS (Lambda, EventBridge, S3, SQS, RDS, DynamoDB)."),
+    emoji("🧩 Full-stack delivery with TypeScript/JavaScript: React, Vue, React Native, Node.js/Express."),
+    emoji("📦 Data ingestion & ETL pipelines (multi-tenant), schema mapping, large spreadsheet imports."),
+    emoji("🔍 Reliability & quality: observability (CloudWatch, BugSnag), CI/CD (GitHub Actions, Fastlane, Firebase), unit testing."),
+    emoji("🤝 Strong cross-team collaboration (product/design/data), docs, code reviews, mentoring.")
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -197,100 +204,89 @@ const educationInfo = {
   ]
 };
 
+// const techStack = {
+//   viewSkillBars: false, //Set it to true to show Proficiency Section
+//   experience: [
+//     {
+//       Stack: "React/Node/Express/MongoDB", //Insert stack or technology you have experience in
+//       progressPercentage: "90%" //Insert relative proficiency in percentage
+//     },
+//     {
+//       Stack: "Angular/Node/Express/PostgreSQL",
+//       progressPercentage: "80%"
+//     },
+//     {
+//       Stack: "Data Analysis/ML/DL/Python",
+//       progressPercentage: "75%"
+//     },
+//     {
+//       Stack: "C#/ASP.NET/SQL",
+//       progressPercentage: "65%"
+//     }
+//   ],
+//   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+// };
 const techStack = {
-  viewSkillBars: false, //Set it to true to show Proficiency Section
+  viewSkillBars: true,
   experience: [
-    {
-      Stack: "React/Node/Express/MongoDB", //Insert stack or technology you have experience in
-      progressPercentage: "90%" //Insert relative proficiency in percentage
-    },
-    {
-      Stack: "Angular/Node/Express/PostgreSQL",
-      progressPercentage: "80%"
-    },
-    {
-      Stack: "Data Analysis/ML/DL/Python",
-      progressPercentage: "75%"
-    },
-    {
-      Stack: "C#/ASP.NET/SQL",
-      progressPercentage: "65%"
-    }
+    { Stack: "TypeScript/JavaScript", progressPercentage: "90%" },
+    { Stack: "React / Vue / React Native / Angular", progressPercentage: "85%" },
+    { Stack: "Node.js / Express / REST APIs / ETL", progressPercentage: "85%" },
+    { Stack: "AWS Serverless (Lambda/EventBridge/S3/SQS/RDS)", progressPercentage: "80%" },
+    { Stack: "SQL (Postgres/MySQL) + Snowflake", progressPercentage: "75%" }
   ],
-  displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+  displayCodersrank: true
 };
-
 // Work experience section
 
 const workExperiences = {
-  display: true, //Set it to true to show workExperiences Section
+  display: true,
   experience: [
-      {
+    {
       role: "Software Engineer",
       company: "Vermont Information Processing",
-      companylogo: require("./assets/images/vip.logo.png"), 
-      desc: "Building scalable, event-driven financial data systems and improving onboarding and mobile reliability.",
-      descBullets: [
-        "Architected an event-driven ETL pipeline (AWS CDK, Lambda, EventBridge, S3, RDS) to transform and sync multi-tenant financial data, reducing manual processing by 70%+.",
-        "Built a full-stack bulk data ingestion “Import Wizard” (Node.js + web UI) with schema mapping and smart field prediction, reducing onboarding friction and improving data accuracy.",
-        "Led modernization of a production React Native app with a shared design system and dependency upgrades, improving stability and reducing production issues.",
-        "Implemented CI/CD with GitHub Actions + Fastlane + Firebase and added production monitoring with BugSnag to improve release reliability."
-      ]
+      companylogo: require("./assets/images/vip.logo.png"),
+      date: "Jan 2024 – Present",
+      desc: "Building event-driven data ingestion systems and improving onboarding + mobile reliability.",
+      // descBullets: [
+      //   "Built an event-driven backend (AWS Lambda, EventBridge, S3, RDS) for multi-tenant data ingestion, reducing manual processing by 70%+.",
+      //   "Designed a full-stack onboarding platform (Vue.js + Node.js) for schema mapping and large-scale imports to speed up time-to-value.",
+      //   "Improved release reliability with CI/CD (GitHub Actions, Fastlane, Firebase) and production monitoring (BugSnag, CloudWatch)."
+      // ]
     },
     {
-      role: "Full Stack Software Engineer/Graduate Research Assistant",
+      role: "Researcher and Developer",
       company: "Canadian Institute for Cybersecurity",
       companylogo: require("./assets/images/cic.logo.jpeg"),
-      date: "June 2021 – October 2023",
-      desc: "Focused on developing AI-powered solutions for cybersecurity and data analysis and presenting complex research findings through intuitive web interfaces.",
-      descBullets: [
-        "Engineered an AI-powered, Angular-based interface for real-time Twitter data analysis, enhancing visualization and user interaction.",
-        "Crafted a Python/PyTorch-based deep learning model for content verification accuracy on social media platforms."
-      ]
+      date: "Sep 2021 – Dec 2023",
+      desc: "Built interactive research tooling and ML pipelines for fake news detection.",
+      // descBullets: [
+      //   "Built a real-time Twitter analysis interface (Angular + Flask) for interactive exploration and visualization.",
+      //   "Trained an NLP model (PyTorch) for fake news detection and built evaluation + preprocessing workflows."
+      // ]
     },
     {
-      role: "Senior Full Stack Developer",
+      role: "Software Engineer",
       company: "Nira Software",
       companylogo: require("./assets/images/nira.logo.jpeg"),
-      date: "February 2019 – August 2021",
-      desc: "Key contributor in developing a cutting-edge web application focused on optimizing user bookings, which significantly enhanced user experience and operational efficiency.",
-      descBullets: [
-        "Spearheaded the design and implementation of comprehensive frontend features using GraphQL and secure RESTful APIs, ensuring efficient data retrieval and integration.",
-        "Supervised and mentored junior developers, focusing on code reviews and enhancing best practices."
-      ]
+      date: "Nov 2017 – Aug 2021",
+      desc: "Shipped end-to-end features for an airline booking/operations platform across frontend, backend, and database layers.",
+      // descBullets: [
+      //   "Delivered product features using React + Node.js + PostgreSQL to improve workflows and UX.",
+      //   "Built and integrated secure REST APIs and state management (Redux) for real-time schedules and reporting.",
+      //   "Handled complex production issues across services and databases; mentored junior devs via reviews."
+      // ]
     },
     {
-      role: "Full Stack Developer",
-      company: "Nira Software",
-      companylogo: require("./assets/images/nira.logo.png"),
-      date: "November 2017 – January 2019",
-      desc: "Integral part of the team that developed an air traveling software utilized by users across more than 18 airlines, incorporating advanced web technologies for optimal functionality.",
-      descBullets: [
-        "Developed the back-end infrastructure with NodeJS and MongoDB, focusing on optimizing data storage, retrieval, and Restful API integration.",
-        "Developed and executed comprehensive unit tests, ensuring high code quality and robustness, significantly reducing bugs and enhancing feature reliability."
-      ]
-    },
-    {
-      role: "Software Developer",
+      role: "Software Engineer",
       company: "KARA2000",
       companylogo: require("./assets/images/kara2000_logo.jpeg"),
-      date: "July 2016 – December 2017",
-      desc: "Focused on developing cross-platform mobile and SaaS web applications for time attendance management in over 300 organizations and hospitsls, enhancing operational efficiency.",
-      descBullets: [
-        "Developed cross-platform applications using React Native and ReactJS, catering to time attendance needs in organizations.",
-        "Deployed robust RESTful APIs using C# and optimized database operations, including SQL procedures, triggers, and scripts, resulting in a 30% system efficiency improvement over three months."
-      ]
-    },
-    {
-      role: "Junior Software Developer",
-      company: "SafaRayaneh",
-      companylogo: require("./assets/images/safa.logo.jpeg"),
-      date: "January 2016 – July 2016",
-      desc: "Collaborated in a dynamic team environment, focusing on software testing and data manipulation to enhance operational efficiency and product quality.",
-      descBullets: [
-        "Worked closely with senior developers in comprehensive software testing, identifying and documenting defects, leading to a 20% reduction in post-release defects.",
-        "Utilized SQL for data extraction and manipulation, creating customized reports and contributing to a 15% increase in operational efficiency."
-      ]
+      date: "Jul 2016 – Dec 2017",
+      desc: "Built mobile + SaaS apps for time attendance systems used at scale.",
+      // descBullets: [
+      //   "Developed React Native + React apps and supported operational workflows.",
+      //   "Built REST APIs with C# and improved DB performance with SQL optimization."
+      // ]
     }
   ]
 };
@@ -344,6 +340,18 @@ const achievementSection = {
   subtitle: "Achievements and Certifications",
 
   achievementsCards: [
+       {
+      title: "Docker Training Course for the Absolute Beginner",
+      subtitle: "KodeKloud, 2025",
+      image: require("./assets/images/docker.png"), // add a simple image or reuse something you have
+      imageAlt: "Docker",
+      footerLink: [
+          {
+          name: "Certification Link",
+          url: "https://learn.kodekloud.com/certificate/7eeedebf-33fb-460c-a335-4695e83b86b2"
+        },
+      ]
+    },
     {
       title: "Javascript Essential Training",
       subtitle: "December 23, 2023",
@@ -409,26 +417,26 @@ const achievementSection = {
         }
       ]
     },
-    {
-      title: "Git Essential Training",
-      subtitle: "Completion date, November 10, 2023",
-      image: require("./assets/images/git_certificate.png"),
-      imageAlt: "Certification of React.js",
-      footerLink: [
-        {
-          name: "Certification Link",
-          url: "https://www.linkedin.com/learning/certificates/5a28d5dc38e05a1a35434b5817dd25769d9dd14aa99ac9a1f4cdbef775aeaba6?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BU3UcurtCTay70XPHk5I6%2Fw%3D%3D"
-        },
-        {
-          name: "Git",
-          url: ""
-        },
-        {
-          name: "Github",
-          url: ""
-        }
-      ]
-    },
+    // {
+    //   title: "Git Essential Training",
+    //   subtitle: "Completion date, November 10, 2023",
+    //   image: require("./assets/images/git_certificate.png"),
+    //   imageAlt: "Certification of React.js",
+    //   footerLink: [
+    //     {
+    //       name: "Certification Link",
+    //       url: "https://www.linkedin.com/learning/certificates/5a28d5dc38e05a1a35434b5817dd25769d9dd14aa99ac9a1f4cdbef775aeaba6?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BU3UcurtCTay70XPHk5I6%2Fw%3D%3D"
+    //     },
+    //     {
+    //       name: "Git",
+    //       url: ""
+    //     },
+    //     {
+    //       name: "Github",
+    //       url: ""
+    //     }
+    //   ]
+    // },
     {
       title: "Javascript AI App with React and Open AI",
       subtitle: "November 15, 2023",
@@ -505,30 +513,30 @@ const achievementSection = {
         }
       ]
     },
-    {
-      title: "Developing Back-End Apps with Node.js and Express",
-      subtitle: "June 20, 2023",
-      image: require("./assets/images/backend_nodejs_express.png"),
-      imageAlt: "Certification of Nodejs/Express",
-      footerLink: [
-        {
-          name: "Certification Link",
-          url: "https://www.coursera.org/account/accomplishments/verify/JV9YN2SA7FQB?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course"
-        },
-        {
-          name: "Express",
-          url: ""
-        },
-        {
-          name: "Server-side Javascript",
-          url: ""
-        },
-        {
-          name: "backend development",
-          url: ""
-        }
-      ]
-    },
+    // {
+    //   title: "Developing Back-End Apps with Node.js and Express",
+    //   subtitle: "June 20, 2023",
+    //   image: require("./assets/images/backend_nodejs_express.png"),
+    //   imageAlt: "Certification of Nodejs/Express",
+    //   footerLink: [
+    //     {
+    //       name: "Certification Link",
+    //       url: "https://www.coursera.org/account/accomplishments/verify/JV9YN2SA7FQB?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course"
+    //     },
+    //     {
+    //       name: "Express",
+    //       url: ""
+    //     },
+    //     {
+    //       name: "Server-side Javascript",
+    //       url: ""
+    //     },
+    //     {
+    //       name: "backend development",
+    //       url: ""
+    //     }
+    //   ]
+    // },
     {
       title: "Node and Express Essentials Badge",
       subtitle: "December 7, 2023",
@@ -553,30 +561,30 @@ const achievementSection = {
         }
       ]
     },
-    {
-      title: "Django Application Development with SQL and Databases",
-      subtitle: "July 5, 2023",
-      image: require("./assets/images/django_sql_certificate.png"),
-      imageAlt: "Certification of Django and SQL",
-      footerLink: [
-        {
-          name: "Certification Link",
-          url: "https://www.coursera.org/account/accomplishments/verify/BJA6RV5UDA57?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=pdf_header_button&utm_product=course"
-        },
-        {
-          name: "Relational Database (RDBMS)",
-          url: ""
-        },
-        {
-          name: "Object Relational Mapping (ORM)",
-          url: ""
-        },
-        {
-          name: "Django (Web Framework)",
-          url: ""
-        }
-      ]
-    },
+    // {
+    //   title: "Django Application Development with SQL and Databases",
+    //   subtitle: "July 5, 2023",
+    //   image: require("./assets/images/django_sql_certificate.png"),
+    //   imageAlt: "Certification of Django and SQL",
+    //   footerLink: [
+    //     {
+    //       name: "Certification Link",
+    //       url: "https://www.coursera.org/account/accomplishments/verify/BJA6RV5UDA57?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=pdf_header_button&utm_product=course"
+    //     },
+    //     {
+    //       name: "Relational Database (RDBMS)",
+    //       url: ""
+    //     },
+    //     {
+    //       name: "Object Relational Mapping (ORM)",
+    //       url: ""
+    //     },
+    //     {
+    //       name: "Django (Web Framework)",
+    //       url: ""
+    //     }
+    //   ]
+    // },
     {
       title: "Introduction to Cloud Computing",
       subtitle: "June 6, 2023",
@@ -625,30 +633,30 @@ const achievementSection = {
         }
       ]
     },
-    {
-      title: "C# for .NET Developers",
-      subtitle: "September 4, 2023",
-      image: require("./assets/images/csharp_certificate.png"),
-      imageAlt: "Certification of C#",
-      footerLink: [
-        {
-          name: "Certification Link",
-          url: "https://www.credly.com/badges/d297e8a6-9fdb-4e21-8c42-0b2a9bb59f8a/linked_in_profile"
-        },
-        {
-          name: "Exception Handling Techniques",
-          url: ""
-        },
-        {
-          name: "Object-Oriented Programming (OOP)",
-          url: ""
-        },
-        {
-          name: "C# programming",
-          url: ""
-        }
-      ]
-    },
+    // {
+    //   title: "C# for .NET Developers",
+    //   subtitle: "September 4, 2023",
+    //   image: require("./assets/images/csharp_certificate.png"),
+    //   imageAlt: "Certification of C#",
+    //   footerLink: [
+    //     {
+    //       name: "Certification Link",
+    //       url: "https://www.credly.com/badges/d297e8a6-9fdb-4e21-8c42-0b2a9bb59f8a/linked_in_profile"
+    //     },
+    //     {
+    //       name: "Exception Handling Techniques",
+    //       url: ""
+    //     },
+    //     {
+    //       name: "Object-Oriented Programming (OOP)",
+    //       url: ""
+    //     },
+    //     {
+    //       name: "C# programming",
+    //       url: ""
+    //     }
+    //   ]
+    // },
     {
       title: "Improving Deep Neural Networks",
       subtitle: "December 31, 2021",

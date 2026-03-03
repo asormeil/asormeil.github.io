@@ -14,14 +14,14 @@ export default function StackProgress() {
             <h1 className="skills-heading">Proficiency</h1>
             {techStack.experience.map((exp, i) => {
               const progressStyle = {
-                width: exp.progressPercentage
+                width: exp.progressPercentage 
               };
               return (
                 <div key={i} className="skill">
                   <p>{exp.Stack}</p>
-                  <div className="meter">
+                  {/* <div className="meter">
                     <span style={progressStyle}></span>
-                  </div>
+                  </div> */}
                 </div>
               );
             })}
