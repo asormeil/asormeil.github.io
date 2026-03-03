@@ -20,7 +20,7 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Asma Sormeily",
+  username: "Asma (Benny) Sormeily",
   title: "Hello, I'm Asma!",
   subTitle: emoji(
     "As an accomplished Full-Stack Engineer with over 7 years of industry experience and a passion for lifelong learning, I bring a rich blend of academic and professional expertise. My educational background is marked by a Master's degree in Computer Science (GPA 4.0/4.0) and a Bachelor's in Software Engineering (GPA 3.52/4.0). My commitment to continuous professional development is further exemplified by a multitude of certifications in diverse technologies and methodologies. Skilled in JavaScript, Node.js, React.js, and both SQL and NoSQL databases, I combine academic rigor with extensive practical industry experience to adeptly navigate and contribute to the ever-evolving landscape of software development"
